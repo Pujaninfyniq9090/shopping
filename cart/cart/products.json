@@ -1,0 +1,559 @@
+[
+    {
+        "id": "product1",
+        "image": "img/products/f1.jpg",
+        "brand": "adidas",
+        "name": "Cartoon Astronaut Shirts",
+        "url": "sproduct1.html",
+        "price": 99.99,
+        "description": "A stylish and fun Cartoon Astronaut T-shirt by Adidas, perfect for casual wear.",
+        "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL"
+        ],
+        "additionalImages": [
+            "img/products/f1.jpg",
+            "img/products/f2.jpg",
+            "img/products/f3.jpg"
+        ]
+    },
+    {
+        "id": "product2",
+        "image": "img/products/f2.jpg",
+        "brand": "Allen Solly",
+        "name": "Cartoon Astronaut Shirts",
+        "url": "sproduct2.html",
+        "price": 110.99,
+        "description": "A high-quality T-shirt from Allen Solly featuring a fun astronaut design.",
+        "sizes": [
+            "M",
+            "L",
+            "XL"
+        ],
+        "additionalImages": [
+            "img/products/f2.jpg",
+            "img/products/f3.jpg",
+            "img/products/f4.jpg"
+        ]
+    },
+    {
+        "id": "product3",
+        "image": "img/products/f3.jpg",
+        "brand": "Levis",
+        "name": "Cartoon Astronaut Shirts",
+        "url": "sproduct3.html",
+        "price": 90.99,
+        "description": "Levis brings you this playful astronaut T-shirt for a trendy look.",
+        "sizes": [
+            "S",
+            "M",
+            "L"
+        ],
+        "additionalImages": [
+            "img/products/f3.jpg",
+            "img/products/f4.jpg",
+            "img/products/f1.jpg"
+        ]
+    },
+    {
+        "id": "product4",
+        "image": "img/products/f4.jpg",
+        "brand": "Arrow",
+        "name": "Cartoon Astronaut Shirts",
+        "url": "sproduct4.html",
+        "price": 79,
+        "description": "Arrow's Cartoon Astronaut T-shirt is a unique, fun design for casual wear.",
+        "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL"
+        ],
+        "additionalImages": [
+            "img/products/f4.jpg",
+            "img/products/f1.jpg",
+            "img/products/f2.jpg"
+        ]
+    },
+    {
+        "id": "product5",
+        "image": "img/products/f5.jpg",
+        "brand": "Peter Englend",
+        "name": "Cartoon Astronaut Shirts",
+        "url": "sproduct5.html",
+        "price": 89.89,
+        "description": "Arrow's Cartoon Astronaut T-shirt is a unique, fun design for casual wear.",
+        "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL"
+        ],
+        "additionalImages": [
+            "img/products/f4.jpg",
+            "img/products/f1.jpg",
+            "img/products/f2.jpg"
+        ]
+    },
+    {
+        "id": "product6",
+        "image": "img/products/f6.jpg",
+        "brand": "Allen Solly",
+        "name": "Cartoon Astronaut Shirts",
+        "url": "sproduct6.html",
+        "price": 150.99,
+        "description": "Arrow's Cartoon Astronaut T-shirt is a unique, fun design for casual wear.",
+        "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL"
+        ],
+        "additionalImages": [
+            "img/products/f4.jpg",
+            "img/products/f1.jpg",
+            "img/products/f2.jpg"
+        ]
+    },
+    {
+        "id": "product7",
+        "image": "img/products/f7.jpg",
+        "brand": "Allen Solly",
+        "name": "Women's Floral Straight Leg Lounge Pants",
+        "url": "sproduct7.html",
+        "price": 128.99,
+        "description": "Arrow's Cartoon Astronaut T-shirt is a unique, fun design for casual wear.",
+        "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL"
+        ],
+        "additionalImages": [
+            "img/products/f4.jpg",
+            "img/products/f1.jpg",
+            "img/products/f2.jpg"
+        ]
+    },
+    {
+        "id": "product8",
+        "image": "img/products/f8.jpg",
+        "brand": "Allen Solly",
+        "name": "Women Kaftan Multicolor Dress",
+        "url": "sproduct8.html",
+        "price": 125.99,
+        "description": "Arrow's Cartoon Astronaut T-shirt is a unique, fun design for casual wear.",
+        "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL"
+        ],
+        "additionalImages": [
+            "img/products/f4.jpg",
+            "img/products/f1.jpg",
+            "img/products/f2.jpg"
+        ]
+    },
+    {
+        "id": "product9",
+        "image": "img/products/n1.jpg",
+        "brand": "Van Heusen",
+        "name": "Plain Light-Blue Shirts",
+        "url": "sproduct9.html",
+        "price": 125.99,
+        "description": "A sophisticated plain light-blue shirt by Van Heusen, ideal for formal settings.",
+        "sizes": [
+            "M",
+            "L",
+            "XL"
+        ],
+        "additionalImages": [
+            "img/products/n1.jpg",
+            "img/products/n2.jpg",
+            "img/products/n3.jpg"
+        ]
+    },
+    {
+        "id": "product10",
+        "image": "img/products/n2.jpg",
+        "brand": "Pepe Jeans",
+        "name": "Men Checks Shirts",
+        "url": "sproduct10.html",
+        "price": 110.99,
+        "description": "Pepe Jeans offers this stylish checked shirt for men, perfect for casual and semi-formal occasions.",
+        "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL"
+        ],
+        "additionalImages": [
+            "img/products/n2.jpg",
+            "img/products/n3.jpg",
+            "img/products/n4.jpg"
+        ]
+    },
+    {
+        "id": "product11",
+        "image": "img/products/n3.jpg",
+        "brand": "H&M",
+        "name": "White Shirts for Men",
+        "url": "sproduct11.html",
+        "price": 190.99,
+        "description": "A classic white shirt from H&M, a must-have staple for any wardrobe.",
+        "sizes": [
+            "M",
+            "L",
+            "XL"
+        ],
+        "additionalImages": [
+            "img/products/n3.jpg",
+            "img/products/n4.jpg",
+            "img/products/n1.jpg"
+        ]
+    },
+    {
+        "id": "product12",
+        "image": "img/products/n4.jpg",
+        "brand": "John Players",
+        "name": "Cartoon Astronaut Shirts",
+        "url": "sproduct12.html",
+        "price": 179,
+        "description": "John Players presents this fun and creative Cartoon Astronaut T-shirt for a playful style.",
+        "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL"
+        ],
+        "additionalImages": [
+            "img/products/n4.jpg",
+            "img/products/n1.jpg",
+            "img/products/n2.jpg"
+        ]
+    },
+    {
+        "id": "product13",
+        "image": "img/products/n5.jpg",
+        "brand": "Nike",
+        "name": "Cartoon Astronaut Shirts",
+        "url": "sproduct13.html",
+        "price": 189.89,
+        "description": "John Players presents this fun and creative Cartoon Astronaut T-shirt for a playful style.",
+        "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL"
+        ],
+        "additionalImages": [
+            "img/products/n4.jpg",
+            "img/products/n1.jpg",
+            "img/products/n2.jpg"
+        ]
+    },
+    {
+        "id": "product14",
+        "image": "img/products/n6.jpg",
+        "brand": "US Polo",
+        "name": "U.S. Polo Assn. Men's Stretch Lounge Shorts",
+        "url": "sproduct14.html",
+        "price": 190.99,
+        "description": "John Players presents this fun and creative Cartoon Astronaut T-shirt for a playful style.",
+        "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL"
+        ],
+        "additionalImages": [
+            "img/products/n4.jpg",
+            "img/products/n1.jpg",
+            "img/products/n2.jpg"
+        ]
+    },
+    {
+        "id": "product15",
+        "image": "img/products/n7.jpg",
+        "brand": "Zara",
+        "name": "Man shirt double pocket shirt",
+        "url": "sproduct15.html",
+        "price": 188.99,
+        "description": "John Players presents this fun and creative Cartoon Astronaut T-shirt for a playful style.",
+        "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL"
+        ],
+        "additionalImages": [
+            "img/products/n4.jpg",
+            "img/products/n1.jpg",
+            "img/products/n2.jpg"
+        ]
+    },
+    {
+        "id": "product16",
+        "image": "img/products/n8.jpg",
+        "brand": "Jack and Jones",
+        "name": "Plain Black Shirts",
+        "url": "sproduct16.html",
+        "price": 175.99,
+        "description": "John Players presents this fun and creative Cartoon Astronaut T-shirt for a playful style.",
+        "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL"
+        ],
+        "additionalImages": [
+            "img/products/n4.jpg",
+            "img/products/n1.jpg",
+            "img/products/n2.jpg"
+        ]
+    },
+    {
+        "id": "product17",
+        "image": "img/products/s1.jpg",
+        "brand": "Nike",
+        "name": "Air Jordan 1 Mid",
+        "url": "sproduct17.html",
+        "price": 1199.99,
+        "description": "Nike's iconic Air Jordan 1 Mid, a classic sneaker that combines style and performance.",
+        "sizes": [
+            "8",
+            "9",
+            "10",
+            "11",
+            "12"
+        ],
+        "additionalImages": [
+            "img/products/s1.jpg",
+            "img/products/s2.jpg",
+            "img/products/s3.jpg"
+        ]
+    },
+    {
+        "id": "product18",
+        "image": "img/products/s2.jpg",
+        "brand": "Nike",
+        "name": "Air Jordan 1 Mid",
+        "url": "sproduct18.html",
+        "price": 1100.99,
+        "description": "Another version of the Air Jordan 1 Mid by Nike, offering a sleek design and top-tier comfort.",
+        "sizes": [
+            "8",
+            "9",
+            "10",
+            "11"
+        ],
+        "additionalImages": [
+            "img/products/s2.jpg",
+            "img/products/s3.jpg",
+            "img/products/s1.jpg"
+        ]
+    },
+    {
+        "id": "product19",
+        "image": "img/products/s3.jpg",
+        "brand": "Nike",
+        "name": "Air Jordan 1 Low SE",
+        "url": "sproduct19.html",
+        "price": 800.99,
+        "description": "The Air Jordan 1 Low SE from Nike is the perfect balance between style and comfort.",
+        "sizes": [
+            "8",
+            "9",
+            "10",
+            "11"
+        ],
+        "additionalImages": [
+            "img/products/s3.jpg",
+            "img/products/s1.jpg",
+            "img/products/s2.jpg"
+        ]
+    },
+    {
+        "id": "product20",
+        "image": "img/products/s4.jpg",
+        "brand": "Nike",
+        "name": "Air Jordan 1 Mid",
+        "url": "sproduct20.html",
+        "price": 600,
+        "description": "The Air Jordan 1 Low SE from Nike is the perfect balance between style and comfort.",
+        "sizes": [
+            "8",
+            "9",
+            "10",
+            "11"
+        ],
+        "additionalImages": [
+            "img/products/s3.jpg",
+            "img/products/s1.jpg",
+            "img/products/s2.jpg"
+        ]
+    },
+    {
+        "id": "product21",
+        "image": "img/products/s5.jpg",
+        "brand": "Nike",
+        "name": "Air Jordan 1 Mid",
+        "url": "sproduct21.html",
+        "price": 500.89,
+        "description": "The Air Jordan 1 Low SE from Nike is the perfect balance between style and comfort.",
+        "sizes": [
+            "8",
+            "9",
+            "10",
+            "11"
+        ],
+        "additionalImages": [
+            "img/products/s3.jpg",
+            "img/products/s1.jpg",
+            "img/products/s2.jpg"
+        ]
+    },
+    {
+        "id": "product22",
+        "image": "img/products/s6.jpg",
+        "brand": "Nike",
+        "name": "Air Jordan 1 Low",
+        "url": "sproduct22.html",
+        "price": 600.99,
+        "description": "The Air Jordan 1 Low SE from Nike is the perfect balance between style and comfort.",
+        "sizes": [
+            "8",
+            "9",
+            "10",
+            "11"
+        ],
+        "additionalImages": [
+            "img/products/s3.jpg",
+            "img/products/s1.jpg",
+            "img/products/s2.jpg"
+        ]
+    },
+    {
+        "id": "product23",
+        "image": "img/products/s7.jpg",
+        "brand": "Nike",
+        "name": "Ambush X Nike Air Force 1 Low",
+        "url": "sproduct23.html",
+        "price": 585.99,
+        "description": "The Air Jordan 1 Low SE from Nike is the perfect balance between style and comfort.",
+        "sizes": [
+            "8",
+            "9",
+            "10",
+            "11"
+        ],
+        "additionalImages": [
+            "img/products/s3.jpg",
+            "img/products/s1.jpg",
+            "img/products/s2.jpg"
+        ]
+    },
+    {
+        "id": "product24",
+        "image": "img/products/s8.jpg",
+        "brand": "Nike",
+        "name": "Ambush X Nike Air Force 1 Low",
+        "url": "sproduct24.html",
+        "price": 590.99,
+        "description": "The Air Jordan 1 Low SE from Nike is the perfect balance between style and comfort.",
+        "sizes": [
+            "8",
+            "9",
+            "10",
+            "11"
+        ],
+        "additionalImages": [
+            "img/products/s3.jpg",
+            "img/products/s1.jpg",
+            "img/products/s2.jpg"
+        ]
+    },
+    {
+        "id": "product25",
+        "image": "img/products/s9.jpg",
+        "brand": "Nike",
+        "name": "Ambush X Nike Air Force 1 Low",
+        "url": "sproduct25.html",
+        "price": 588.99,
+        "description": "The Air Jordan 1 Low SE from Nike is the perfect balance between style and comfort.",
+        "sizes": [
+            "8",
+            "9",
+            "10",
+            "11"
+        ],
+        "additionalImages": [
+            "img/products/s3.jpg",
+            "img/products/s1.jpg",
+            "img/products/s2.jpg"
+        ]
+    },
+    {
+        "id": "product26",
+        "image": "img/products/s10.jpg",
+        "brand": "Nike",
+        "name": "Air Jordan 1 Low",
+        "url": "sproduct26.html",
+        "price": 499.99,
+        "description": "The Air Jordan 1 Low SE from Nike is the perfect balance between style and comfort.",
+        "sizes": [
+            "8",
+            "9",
+            "10",
+            "11"
+        ],
+        "additionalImages": [
+            "img/products/s3.jpg",
+            "img/products/s1.jpg",
+            "img/products/s2.jpg"
+        ]
+    },
+    {
+        "id": "product27",
+        "image": "img/products/s11.jpg",
+        "brand": "Nike",
+        "name": "Air Jordan 1 Low",
+        "url": "sproduct27.html",
+        "price": 679.99,
+        "description": "The Air Jordan 1 Low SE from Nike is the perfect balance between style and comfort.",
+        "sizes": [
+            "8",
+            "9",
+            "10",
+            "11"
+        ],
+        "additionalImages": [
+            "img/products/s3.jpg",
+            "img/products/s1.jpg",
+            "img/products/s2.jpg"
+        ]
+    },
+    {
+        "id": "product28",
+        "image": "img/products/s12.jpg",
+        "brand": "Nike",
+        "name": "Air Jordan 1 Low",
+        "url": "sproduct28.html",
+        "price": 599.99,
+        "description": "The Air Jordan 1 Low SE from Nike is the perfect balance between style and comfort.",
+        "sizes": [
+            "8",
+            "9",
+            "10",
+            "11"
+        ],
+        "additionalImages": [
+            "img/products/s3.jpg",
+            "img/products/s1.jpg",
+            "img/products/s2.jpg"
+        ]
+    }
+]

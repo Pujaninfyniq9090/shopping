@@ -1,0 +1,87 @@
+[
+    {
+      "image": "img/products/s1.jpg",
+      "brand": "Nike",
+      "title": "Air Jordan 1 Mid",
+      "price": 1199.99,
+      "url": "sproduct17.html"
+    },
+    {
+      "image": "img/products/s2.jpg",
+      "brand": "Nike",
+      "title": "Air Jordan 1 Mid",
+      "price": 1100.99,
+      "url": "sproduct18.html"
+    },
+    {
+      "image": "img/products/s3.jpg",
+      "brand": "Nike",
+      "title": "Air Jordan 1 Low SE",
+      "price": 800.99,
+      "url": "sproduct19.html"
+    },
+    {
+      "image": "img/products/s4.jpg",
+      "brand": "Nike",
+      "title": "Air Jordan 1 Mid",
+      "price": 600.0,
+      "url": "sproduct20.html"
+    },
+    {
+      "image": "img/products/s5.jpg",
+      "brand": "Nike",
+      "title": "Air Jordan 1 Mid",
+      "price": 500.80,
+      "url": "sproduct21.html"
+    },
+    {
+      "image": "img/products/s6.jpg",
+      "brand": "Nike",
+      "title": "Air Jordan 1 Low",
+      "price": 600.99,
+      "url": "sproduct22.html"
+    },
+    {
+      "image": "img/products/s7.jpg",
+      "brand": "Nike",
+      "title": "Ambush X Nike Air Force 1 Low",
+      "price": 585.99,
+      "url": "sproduct23.html"
+    },
+    {
+      "image": "img/products/s8.jpg",
+      "brand": "Nike",
+      "title": "Ambush X Nike Air Force 1 Low",
+      "price": 590.99,
+      "url": "sproduct24.html"
+    },
+    {
+      "image": "img/products/s9.jpg",
+      "brand": "Nike",
+      "title": "Ambush X Nike Air Force 1 Low",
+      "price": 588.99,
+      "url": "sproduct25.html"
+    },
+    {
+      "image": "img/products/s10.jpg",
+      "brand": "Nike",
+      "title": "Air Jordan 1 Low",
+      "price": 499.99,
+      "url": "sproduct26.html"
+    },
+    {
+      "image": "img/products/s11.jpg",
+      "brand": "Nike",
+      "title": "Air Jordan 1 Low",
+      "price": 679.99,
+      "url": "sproduct27.html"
+    },
+    {
+      "image": "img/products/s12.jpg",
+      "brand": "Nike",
+      "title": "Air Jordan 1 Low",
+      "price": 599.99,
+      "url": "sproduct28.html"
+    }
+  ]
+  

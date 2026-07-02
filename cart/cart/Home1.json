@@ -1,0 +1,59 @@
+[
+    {
+      "image": "img/products/f1.jpg",
+      "brand": "adidas",
+      "title": "Cartoon Astronaut T-Shirts",
+      "price": 99.99,
+      "url": "sproduct1.html"
+    },
+    {
+      "image": "img/products/f2.jpg",
+      "brand": "Allen Solly",
+      "title": "Cartoon Astronaut T-Shirts",
+      "price": 110.99,
+      "url": "sproduct2.html"
+    },
+    {
+      "image": "img/products/f3.jpg",
+      "brand": "Levis",
+      "title": "Cartoon Astronaut T-Shirts",
+      "price": 90.99,
+      "url": "sproduct3.html"
+    },
+    {
+      "image": "img/products/f4.jpg",
+      "brand": "Arrow",
+      "title": "Cartoon Astronaut T-Shirts",
+      "price": 79.00,
+      "url": "sproduct4.html"
+    },
+    {
+      "image": "img/products/f5.jpg",
+      "brand": "Peter Englend",
+      "title": "Cartoon Astronaut T-Shirts",
+      "price": 89.89,
+      "url": "sproduct5.html"
+    },
+    {
+      "image": "img/products/f6.jpg",
+      "brand": "Louis Philippe",
+      "title": "Cartoon Astronaut T-Shirts",
+      "price": 150.99,
+      "url": "sproduct6.html"
+    },
+    {
+      "image": "img/products/f7.jpg",
+      "brand": "Blackberrys",
+      "title": "Women's Floral Straight Leg Lounge Pants",
+      "price": 128.99,
+      "url": "sproduct7.html"
+    },
+    {
+      "image": "img/products/f8.jpg",
+      "brand": "Tommy Hilfiger",
+      "title": "Women Kaftan Multicolor Dress",
+      "price": 125.99,
+      "url": "sproduct8.html"
+    }
+  ]
+  

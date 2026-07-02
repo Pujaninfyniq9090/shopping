@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Shopping </title>
+    <script defer src="https://use.fontawesome.com/releases/v5.15.4/js/all.js"></script>
+    <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="shop.html">
+</head>
+
+<body>
+
+    <section id="header">
+        <a href="#"><img src="img/logo.png" class="logo" alt=""></a>
+
+        <div class="d-flex">
+            <ul id="navbar" class="tem">
+                <li><a href="index.html">Home</a></li>
+                <li><a class="active" href="shop.html">Shop</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <!-- <li id="lg-bag er"><a href="cart.html"><i class="fa-solid fa-bag-shopping"></i></a></li> -->
+                <a href="#" id="close" onclick="toggleNavbar()"><i class="fa-solid fa-xmark"></i></a>
+            </ul>
+            <div id="mobile">
+                <a id="mobile2" href="cart.html"><svg class="size" xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 448 512"><!--!Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+                        <path
+                            d="M160 112c0-35.3 28.7-64 64-64s64 28.7 64 64l0 48-128 0 0-48zm-48 48l-64 0c-26.5 0-48 21.5-48 48L0 416c0 53 43 96 96 96l256 0c53 0 96-43 96-96l0-208c0-26.5-21.5-48-48-48l-64 0 0-48C336 50.1 285.9 0 224 0S112 50.1 112 112l0 48zm24 48a24 24 0 1 1 0 48 24 24 0 1 1 0-48zm152 24a24 24 0 1 1 48 0 24 24 0 1 1 -48 0z" />
+                    </svg><span id="cart-badge" class="badge">0</span></a>
+                <i id="bar" class="fas fa-bars" onclick="toggleNavbar()"></i> <!-- Call toggleNavbar() function -->
+            </div>
+        </div>
+
+
+    </section>
+
+    <section id="prodetails" class="section-p1">
+        <div class="single-pro-image">
+            <img src="img/products/f8.jpg" width="100%" id="MainImg" alt="">
+            </div>
+        </div>
+
+        <div class="single-pro-details">
+            <h6>Pants</h6>
+            <h4>Women Kaftan Multicolor Dress</h4>
+            <h2>$125.99</h2>
+            <select>
+                <option>Select Size</option>
+                <option>XL</option>
+                <option>XXL</option>
+                <option>Small</option>
+                <option>Large</option>
+            </select>
+            <input type="number" value="1" id="product-quantity">
+            <button class="normal" onclick="addToCart('product8')">Add To Cart</button>
+            <h4>Product Details</h4>
+            <span>The Allen Solly Women's Pants are designed for both comfort and style, making them a perfect addition to any wardrobe. Crafted from premium-quality fabric, these pants provide a soft, breathable, and stretchable fit, ensuring all-day comfort. Whether you're heading to work, a casual outing, or just lounging at home, these pants offer a versatile look that blends fashion with functionality.</span>
+        </div>
+    </section>
+
+    <section id="newsletter" class="section-p1 section-m1">
+        <div class="newstext">
+            <h4>Sign Up For Newsletters</h4>
+            <p>Get E-mail updates about our letest shop and <span>special offers.</span></p>
+        </div>
+        <div class="form">
+            <input type="text" placeholder="Your email address">
+            <button class="normal">Sign Up</button>
+        </div>
+    </section>
+
+    <footer class="section-p1">
+        <div class="col">
+            <img class="logo" src="img/logo.png" alt="">
+            <h4>Contact</h4>
+            <p><strong>Address:</strong>Dev Atelier, A-1114, Prahlad Nagar, Ahmedabad, 380015.</p>
+            <p><strong>Phone:</strong>+91 96240 82591</p>
+            <p><strong>Hours:</strong>Mon - Sat 10:00 - 18:00.</p>
+            <div class="follow">
+                <h4>Follow us</h4>
+                <div class="icon">
+                    <div class="fab fa-facebook"></div>
+                    <div class="fab fa-instagram"></div>
+                    <div class="fab fa-twitter"></div>
+                    <div class="fab fa-youtube"></div>
+                    <div class="fab fa-google"></div>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <h4>About</h4>
+            <a href="about.html">About us</a>
+            <a href="contact.html">Contact us</a>
+        </div>
+
+        <div class="col">
+            <h4>My Account</h4>
+            <a href="cart.html">View Cart</a>
+        </div>
+
+        <div class="col install">
+            <h4>Install App</h4>
+            <p>From App Store or Google Play</p>
+            <div class="row">
+                <img src="img/pay/app.jpg" alt="">
+                <img src="img/pay/play.jpg" alt="">
+            </div>
+            <p>Secured Payment Gateways</p>
+            <img src="img/pay/pay.png" alt="">
+        </div>
+
+        <div class="copyright">
+            <p>© 2025, E-commerce Online Shopping </p>
+        </div>
+    </footer>
+
+
+    <script>
+        // Get all small images
+        let smallImages = document.querySelectorAll('.small-img');
+        
+        // Loop through each small image
+        smallImages.forEach(function(image) {
+            image.addEventListener('click', function() {
+                // Get the src of the clicked image
+                let newSrc = image.getAttribute('src');
+                
+                // Set the main image's src to the clicked small image's src
+                document.getElementById('MainImg').src = newSrc;
+            });
+        });
+    </script>
+    
+
+    <script src="script.js"></script>
+</body>
+
+</html>

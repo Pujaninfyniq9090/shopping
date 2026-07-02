@@ -1,0 +1,59 @@
+[
+    {
+      "image": "img/products/n1.jpg",
+      "brand": "Van Heusen",
+      "title": "Plain Light-Blue Shirts",
+      "price": 125.99,
+      "url": "sproduct9.html"
+    },
+    {
+      "image": "img/products/n2.jpg",
+      "brand": "Pepe Jeans",
+      "title": "Men Checks Shirts",
+      "price": 110.99,
+      "url": "sproduct10.html"
+    },
+    {
+      "image": "img/products/n3.jpg",
+      "brand": "H&M",
+      "title": "White Shirts for Men",
+      "price": 190.99,
+      "url": "sproduct11.html"
+    },
+    {
+      "image": "img/products/n4.jpg",
+      "brand": "John Players",
+      "title": "Cartoon Astronaut Shirts",
+      "price": 179.0,
+      "url": "sproduct12.html"
+    },
+    {
+      "image": "img/products/n5.jpg",
+      "brand": "Nike",
+      "title": "Cartoon Astronaut Shirts",
+      "price": 189.89,
+      "url": "sproduct13.html"
+    },
+    {
+      "image": "img/products/n6.jpg",
+      "brand": "US Polo",
+      "title": "U.S. Polo Assn. Men's Stretch Lounge Shorts",
+      "price": 190.99,
+      "url": "sproduct14.html"
+    },
+    {
+      "image": "img/products/n7.jpg",
+      "brand": "Zara",
+      "title": "Man Shirt Double Pocket Shirt",
+      "price": 188.99,
+      "url": "sproduct15.html"
+    },
+    {
+      "image": "img/products/n8.jpg",
+      "brand": "Jack and Jones",
+      "title": "Plain Black Shirts",
+      "price": 175.99,
+      "url": "sproduct16.html"
+    }
+  ]
+  

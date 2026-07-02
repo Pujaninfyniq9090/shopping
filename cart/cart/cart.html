@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Shopping </title>
+    <script defer src="https://use.fontawesome.com/releases/v5.15.4/js/all.js"></script>
+    <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="sproduct.html">
+    <link rel="stylesheet" href="shop.html">
+
+</head>
+
+  <!-- Login/Registration Modal -->
+  <div id="loginModal" class="login-modal">
+    <div class="login-content">
+        <div class="login-header">
+            <h2>Welcome Back!</h2>
+            <span class="close-modal" onclick="closeLoginModal()">&times;</span>
+        </div>
+        
+        <div class="login-toggle">
+            <button onclick="switchForm('login')" class="active">Login</button>
+            <button onclick="switchForm('register')">Register</button>
+        </div>
+
+        <div id="loginFormContainer" class="form-container active">
+            <form class="login-form">
+                <input type="email" placeholder="Email" required>
+                <input type="password" placeholder="Password" required>
+                <button type="submit">Login</button>
+                
+             
+            </form>
+        </div>
+
+        <div id="registerFormContainer" class="form-container">
+            <form class="register-form">
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Email" required>
+                <input type="password" placeholder="Password" required>
+                <input type="password" placeholder="Confirm Password" required>
+                <button type="submit">Create Account</button>
+                
+                
+            </form>
+        </div>
+    </div>
+</div>
+
+<script>
+    function openLoginModal() {
+        const modal = document.getElementById('loginModal');
+        const content = modal.querySelector('.login-content');
+        modal.style.display = 'block';
+        setTimeout(() => {
+            content.classList.add('show');
+        }, 10);
+    }
+
+    function closeLoginModal() {
+        const modal = document.getElementById('loginModal');
+        const content = modal.querySelector('.login-content');
+        content.classList.remove('show');
+        setTimeout(() => {
+            modal.style.display = 'none';
+        }, 300);
+    }
+
+    function switchForm(type) {
+        const loginButton = document.querySelector('.login-toggle button:first-child');
+        const registerButton = document.querySelector('.login-toggle button:last-child');
+        const loginForm = document.getElementById('loginFormContainer');
+        const registerForm = document.getElementById('registerFormContainer');
+
+        if (type === 'login') {
+            loginButton.classList.add('active');
+            registerButton.classList.remove('active');
+            loginForm.classList.add('active');
+            registerForm.classList.remove('active');
+        } else {
+            registerButton.classList.add('active');
+            loginButton.classList.remove('active');
+            registerForm.classList.add('active');
+            loginForm.classList.remove('active');
+        }
+    }
+
+    // Close modal if clicked outside
+    window.onclick = function(event) {
+        const modal = document.getElementById('loginModal');
+        if (event.target == modal) {
+            closeLoginModal();
+        }
+    }
+</script>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+        background-color: #f4f4f4;
+    }
+
+    .login-modal {
+        display: none;
+        position: fixed;
+        z-index: 1000;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        overflow: auto;
+        background-color: rgba(0,0,0,0.5);
+        backdrop-filter: blur(5px);
+    }
+
+    .login-content {
+        background-color: white;
+        margin: 5% auto;
+        border-radius: 15px;
+        width: 380px;
+        max-width: 90%;
+        position: relative;
+        overflow: hidden;
+        box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        transform: scale(0.9);
+        opacity: 0;
+        transition: all 0.3s ease;
+    }
+
+    .login-content.show {
+        transform: scale(1);
+        opacity: 1;
+    }
+
+    .login-header {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        text-align: center;
+        padding: 20px;
+        position: relative;
+    }
+
+    .login-header h2 {
+        margin: 0;
+        font-weight: 600;
+    }
+
+    .close-modal {
+        position: absolute;
+        right: 15px;
+        top: 15px;
+        color: white;
+        font-size: 24px;
+        cursor: pointer;
+        transition: transform 0.2s;
+    }
+
+    .close-modal:hover {
+        transform: rotate(90deg);
+    }
+
+    .login-toggle {
+        display: flex;
+        background-color: #f0f0f0;
+    }
+
+    .login-toggle button {
+        flex: 1;
+        background: none;
+        border: none;
+        padding: 15px;
+        font-weight: 600;
+        color: #888;
+        transition: all 0.3s ease;
+    }
+
+    .login-toggle button.active {
+        color: white;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    }
+
+    .form-container {
+        display: none;
+        padding: 30px;
+    }
+
+    .form-container.active {
+        display: block;
+    }
+
+    .login-form, .register-form {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .login-form input, .register-form input {
+        margin: 10px 0;
+        padding: 12px 15px;
+        border: 1px solid #ddd;
+        border-radius: 25px;
+        font-size: 14px;
+        transition: all 0.3s ease;
+    }
+
+    .login-form input:focus, .register-form input:focus {
+        outline: none;
+        border-color: #667eea;
+        box-shadow: 0 0 0 2px rgba(102, 126, 234, 0.2);
+    }
+
+    .form-container button {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        border: none;
+        padding: 12px;
+        border-radius: 25px;
+        margin-top: 15px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: transform 0.2s;
+    }
+
+    .form-container button:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+    }
+
+    .social-login {
+        display: flex;
+        justify-content: center;
+        margin-top: 20px;
+    }
+
+    .social-login a {
+        margin: 0 10px;
+        color: #667eea;
+        font-size: 24px;
+        transition: color 0.3s ease;
+    }
+
+    .social-login a:hover {
+        color: #764ba2;
+    }
+
+    .forgot-password {
+        text-align: center;
+        margin-top: 15px;
+        font-size: 12px;
+        color: #888;
+    }
+
+    .forgot-password a {
+        color: #667eea;
+        text-decoration: none;
+    }
+</style>
+
+<body>
+
+    <section id="header">
+        <a href="#"><img src="img/logo.png" class="logo" alt=""></a>
+        <div class="d-flex">
+            <ul id="navbar" class="tem">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <!-- <li id="lg-bag er"><a href="cart.html"><i class="fa-solid fa-bag-shopping"></i></a></li> -->
+                <a href="#" id="close" onclick="toggleNavbar()"><i class="fa-solid fa-xmark"></i></a>
+            </ul>
+            <div id="mobile">
+                <a id="mobile2" href="cart.html">
+                    <svg class="size" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+                        <path
+                            d="M160 112c0-35.3 28.7-64 64-64s64 28.7 64 64l0 48-128 0 0-48zm-48 48l-64 0c-26.5 0-48 21.5-48 48L0 416c0 53 43 96 96 96l256 0c53 0 96-43 96-96l0-208c0-26.5-21.5-48-48-48l-64 0 0-48C336 50.1 285.9 0 224 0S112 50.1 112 112l0 48zm24 48a24 24 0 1 1 0 48 24 24 0 1 1 0-48zm152 24a24 24 0 1 1 48 0 24 24 0 1 1 -48 0z" />
+                    </svg>
+                
+                    <!-- Badge for cart count -->
+                    <span id="cart-badge" class="badge">0</span>
+                </a>
+                <i id="bar" class="fas fa-bars" onclick="toggleNavbar()"></i> <!-- Call toggleNavbar() function -->
+            </div>    <div class="">
+                <a href="#" style="text-decoration: none; color: #000;" onclick="openLoginModal()"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-person-circle" viewBox="0 0 16 16">
+                    <path d="M11 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0"/>
+                    <path fill-rule="evenodd" d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8m8-7a7 7 0 0 0-5.468 11.37C3.242 11.226 4.805 10 8 10s4.757 1.225 5.468 2.37A7 7 0 0 0 8 1"/>
+                  </svg></a>
+            </div>
+        </div>
+    </section>
+
+    <section id="page-header" class="about-header">
+        <h2>#cart</h2>
+        <p>Add your Products & SAVE up to 70%!</p>
+    </section>
+
+    <section id="cart" class="section-p1">
+        <table width="100%">
+            <thead>
+                <tr>
+                    <td>REMOVE</td>
+                    <td>IMAGE</td>
+                    <td>PRODUCT</td>
+                    <td>PRICE</td>
+                    <td>QUANTITY</td>
+                    <td>SUBTOTAL</td>
+                </tr>
+            </thead>
+            <tbody id="cart-items">
+                <!-- Cart items will be dynamically injected here -->
+            </tbody>
+        </table>
+    </section>
+
+    <section id="cart-add" class="section-p1">
+        <div id="coupon" class="coupon">
+            <h3>Apply Coupon</h3>
+            <div>
+                <input type="text" placeholder="Enter Your Coupon" id="">
+                <button class="normal">Apply</button>
+            </div>
+        </div>
+
+        <div id="subtotal">
+            <h3>Cart Totals</h3>
+            <table>
+                <tr>
+                    <td>Cart subtotal</td>
+                    <td id="subtotalAmount">$0</td>
+                </tr>
+                <tr>
+                    <td>Shipping</td>
+                    <td id="shippingAmount">Free</td>
+                </tr>
+                <tr>
+                    <td><strong>Total</strong></td>
+                    <td id="totalAmount2"><strong>$0</strong></td>
+                </tr>
+            </table>
+            <button class="normal">Proceed to checkout</button>
+        </div>
+    </section>
+
+    <footer class="section-p1">
+        <div class="col">
+            <img class="logo" src="img/logo.png" alt="">
+            <h4>Contact</h4>
+            <p><strong>Address:</strong>Dev Atelier, A-1114, Prahlad Nagar, Ahmedabad, 380015.</p>
+            <p><strong>Phone:</strong>+91 96240 82591</p>
+            <p><strong>Hours:</strong>Mon - Sat 10:00 - 18:00.</p>
+            <div class="follow">
+                <h4>Follow us</h4>
+                <div class="icon">
+                    <div class="fab fa-facebook"></div>
+                    <div class="fab fa-instagram"></div>
+                    <div class="fab fa-twitter"></div>
+                    <div class="fab fa-youtube"></div>
+                    <div class="fab fa-google"></div>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <h4>About</h4>
+            <a href="about.html">About us</a>
+            <a href="contact.html">Contact us</a>
+        </div>
+
+        <div class="col">
+            <h4>My Account</h4>
+            <a href="cart.html">View Cart</a>
+        </div>
+
+        <div class="col install">
+            <h4>Install App</h4>
+            <p>From App Store or Google Play</p>
+            <div class="row">
+                <img src="img/pay/app.jpg" alt="">
+                <img src="img/pay/play.jpg" alt="">
+            </div>
+            <p>Secured Payment Gateways</p>
+            <img src="img/pay/pay.png" alt="">
+        </div>
+
+        <div class="copyright">
+            <p>© 2025, E-commerce Online Shopping </p>
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
